@@ -156,7 +156,7 @@
   function sw(){var s=I('b-sw');s.textContent='';COL.forEach(function(c){var b=btn('',function(){P.c=c[0];sw();page();dirty();s.querySelector('[aria-pressed=true]').focus({preventScroll:true})});b.style.setProperty('--k',c[0]);b.setAttribute('aria-label',c[1]);b.title=c[1];b.setAttribute('aria-pressed',String(P.c===c[0]));s.appendChild(b)})}
   function dev(){seg(I('b-dev'),[['pc','컴퓨터'],['ph','휴대폰']],P.d,function(k){P.d=k;dev();page()})}
   ['b-name','b-copy'].forEach(function(id){I(id).addEventListener('input',function(){page();dirty()})});
-  I('b-pub').addEventListener('click',function(){I('b-note').textContent='발행했어요. 체험 화면이라 저장되지는 않아요.';I('b-pub').disabled=true});
+  I('b-pub').addEventListener('click',function(){I('b-note').textContent='발행했어요. 데모 화면이라 저장되지 않아요.';I('b-pub').disabled=true});
   sw();dev();list();page();
 
   /* 3. 답안 채점 */

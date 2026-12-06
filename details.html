@@ -28,13 +28,13 @@
       <h2>이언에듀케이션 시스템 구축</h2>
       <p class="lead">여러 관을 운영하는 학원의 상담 · 반 편성 · 출결 · 시험 · 성적표 · 교재 · 수납 · 문자 · 홈페이지를 한곳에서 통합 운영하는 시스템입니다. 제품명은 WInO Academy입니다. 기획 · 설계 · 개발 · 배포 전 과정을 주도하며, 역할을 분담한 AI 에이전트 팀과 함께 개발하고 있습니다.</p>
       <ul class="ticks">
-        <li>관리자 · 학부모 및 학생 포털 · 공개 홈을 단일 서버로 연결</li>
+        <li>관리자 · 학부모 · 학생 포털 · 공개 홈을 단일 서버로 연결</li>
         <li>로그인 보안: 세션 관리 · 2단계 인증 · 비밀번호 초기화 통제</li>
         <li>개발자 없이 운영하는 홈페이지: 홈 빌더의 드래그 앤 드롭 화면 구성, 관리자 화면에서 팝업 관리</li>
       </ul>
       <p class="tech">Java · Spring Boot · Spring Security · React · Next.js · TypeScript · PostgreSQL · Docker · Linux</p>
     </div>
-    <figure><span class="frame"><img src="img/wino-dash.webp" width="1200" height="750" alt="WInO Academy 관리자 대시보드. 운영 중인 반, 학생 수, 출석, 문자 발송, 미납 현황"></span><figcaption>관리자 대시보드 · 개발 중인 화면, 수치는 테스트 데이터</figcaption></figure>
+    <figure><span class="frame"><img src="img/wino-dash.webp" width="1200" height="750" alt="WInO Academy 관리자 대시보드. 운영 중인 반, 학생 수, 출석, 문자 발송, 미납 현황"></span><figcaption>관리자 대시보드 · 개발 중 화면 · 수치는 테스트 데이터</figcaption></figure>
   </div>
 
   <div class="block">
@@ -55,7 +55,7 @@
         <div class="wire wire-1" aria-hidden="true"><i></i></div>
         <div class="data"><b>PostgreSQL</b><p>학원(관)별 데이터 분리</p></div>
       </div>
-      <div class="who" style="grid-template-columns:minmax(0,1fr)"><div><b>본사 · 원장</b><p>전관 통합 조회 · 과목 및 반 규칙 · 장학 정책 · 사업자 및 급여 자료 · 가맹 현황 관리</p></div><div><b>관 관리자 · 강사 · 직원</b><p>상담 · 반 편성 · 출석부 · 관리일지 · 숙제 · 시험 출제 및 채점 · 청구 및 수납 · 문자 발송 처리</p></div><div><b>학부모 · 학생</b><p>시간표 · 출결 · 성적표 · 숙제 · 가정통신문 · 특강 신청 · 차량 정보를 모바일에서 확인</p></div></div>
+      <div class="who" style="grid-template-columns:minmax(0,1fr)"><div><b>본사 · 원장</b><p>전관 통합 조회 · 과목 · 반 규칙 · 장학 정책 · 사업자 · 급여 자료 · 가맹 현황 관리</p></div><div><b>관 관리자 · 강사 · 직원</b><p>상담 · 반 편성 · 출석부 · 관리일지 · 숙제 · 시험 출제 · 채점 · 청구 · 수납 · 문자 발송 처리</p></div><div><b>학부모 · 학생</b><p>시간표 · 출결 · 성적표 · 숙제 · 가정통신문 · 특강 신청 · 차량 정보를 모바일에서 확인</p></div></div>
     </div>
   </div>
 
@@ -65,7 +65,7 @@
   </div>
 
   <div class="block" id="cases"><h3>문제 해결 사례 세 가지</h3>
-    <ol class="cases"><li class="case"><p class="no" aria-hidden="true">01</p><h4>계정별 메뉴 권한 제어</h4><dl><div><dt>문제</dt><dd>본사 · 원장 · 관 관리자 · 학부모의 업무가 서로 다르고 메뉴가 177개에 달해, 모든 사용자에게 같은 화면을 제공할 수 없는 상황</dd></div><div><dt>해결</dt><dd>역할 이름을 코드에 고정하지 않고, 메뉴 · 버튼 권한을 읽기 · 쓰기로 나눠 관리자 화면의 그룹권한 관리(RBAC)에서 설정. 서버에서도 동일한 권한으로 재검증</dd></div><div class="res"><dt>결과</dt><dd>업무 열여섯 묶음, 메뉴 177개를 로그인 계정의 권한에 따라 구분 노출. <a href="demos.html#try">데모</a>에서 계정 전환 가능</dd></div></dl></li><li class="case"><p class="no" aria-hidden="true">02</p><h4>손글씨 답안 채점</h4><dl><div><dt>문제</dt><dd>손글씨 답안은 한 장씩 수작업으로 채점해야 했고, AI에 전부 맡기면 글자를 추측해 오답을 정답으로 처리하는 경우 발생</dd></div><div><dt>해결</dt><dd>답 칸 위치는 시험지 PDF 좌표에서 직접 산출하고, 글씨는 두 AI가 각각 판독해 결과가 일치할 때만 채택. 확신도가 낮은 칸만 사람이 검수한 뒤 성적표로 연계 <a href="#grader">손글씨 채점기</a></dd></div><div class="res"><dt>결과</dt><dd>시험지 한 종류 140문항을 수작업 채점 결과와 대조해 오채점 칸 0, 사람 확인으로 넘긴 칸 32</dd></div></dl></li><li class="case"><p class="no" aria-hidden="true">03</p><h4>관별 데이터 분리</h4><dl><div><dt>문제</dt><dd>여러 관이 한 시스템을 함께 쓰는 구조에서, 한 관의 데이터가 다른 관에 노출되지 않아야 하는 요건</dd></div><div><dt>해결</dt><dd>관 구분 규칙을 서버와 PostgreSQL 행 단위 보안(RLS) 두 계층에 적용. 주요 저장 · 조회는 감사 로그로 기록하고 관리자 화면에서 조회 가능</dd></div><div class="res"><dt>결과</dt><dd>서버 필터링이 한 곳 누락되어도 DB에서 한 번 더 차단하는 이중 방어 구조</dd></div></dl></li></ol>
+    <ol class="cases"><li class="case"><p class="no" aria-hidden="true">01</p><h4>계정별 메뉴 권한 제어</h4><dl><div><dt>문제</dt><dd>본사 · 원장 · 관 관리자 · 학부모의 업무가 서로 다르고 메뉴가 177개에 달해, 사용자별 화면 구분이 필요한 상황</dd></div><div><dt>해결</dt><dd>역할 이름을 코드에 고정하지 않고, 메뉴 · 버튼 권한을 읽기 · 쓰기로 나눠 관리자 화면의 그룹권한 관리(RBAC)에서 설정. 서버에서도 동일한 권한으로 재검증</dd></div><div class="res"><dt>결과</dt><dd>업무 열여섯 묶음, 메뉴 177개를 로그인 계정의 권한에 따라 구분 노출. <a href="demos.html#try">데모</a>에서 계정 전환 가능</dd></div></dl></li><li class="case"><p class="no" aria-hidden="true">02</p><h4>손글씨 답안 채점</h4><dl><div><dt>문제</dt><dd>손글씨 답안의 수작업 채점 부담, AI에 전부 맡기면 글자를 추측해 오답을 정답으로 처리하는 문제</dd></div><div><dt>해결</dt><dd>답 칸 위치는 시험지 PDF 좌표에서 직접 산출하고, 글씨는 두 AI가 각각 판독해 결과가 일치할 때만 채택. 확신도가 낮은 칸만 사람이 검수한 뒤 성적표로 연계 <a href="#grader">손글씨 채점기</a></dd></div><div class="res"><dt>결과</dt><dd>시험지 한 종류 140문항을 수작업 채점 결과와 대조해 오채점 칸 0, 사람 확인으로 넘긴 칸 32</dd></div></dl></li><li class="case"><p class="no" aria-hidden="true">03</p><h4>관별 데이터 분리</h4><dl><div><dt>문제</dt><dd>여러 관이 한 시스템을 함께 쓰는 구조에서, 한 관의 데이터가 다른 관에 노출되지 않아야 하는 요건</dd></div><div><dt>해결</dt><dd>관 구분 규칙을 서버와 PostgreSQL 행 단위 보안(RLS) 두 계층에 적용. 주요 저장 · 조회는 감사 로그로 기록하고 관리자 화면에서 조회 가능</dd></div><div class="res"><dt>결과</dt><dd>서버 필터링이 한 곳 누락되어도 DB에서 한 번 더 차단하는 이중 방어 구조</dd></div></dl></li></ol>
   </div>
 </div></section>
 
@@ -141,7 +141,7 @@
         <p class="kind">자체 개발 서비스 · 영어 단어 학습 앱 · 2026.09 – 출시 전</p>
         <h2><img src="img/punda-face-1128.webp" alt="" width="160" height="174">더푼다</h2>
         <p class="one">하루 5분, 10단어 학습</p>
-        <p class="lead">학원 학생이 매일 10단어씩 학습하는 앱입니다. 학생은 선생님이 발급한 코드로 시작하고, 학원은 관리자 화면에서 단어장 · 반별 배정 · 신고를 관리합니다. 학생 앱 · 관리자 화면 · 서버를 단독으로 개발했습니다.</p>
+        <p class="lead">학원 학생이 매일 10단어씩 학습하는 앱입니다. 학생은 강사가 발급한 코드로 시작하고, 학원은 관리자 화면에서 단어장 · 반별 배정 · 신고를 관리합니다. 학생 앱 · 관리자 화면 · 서버를 단독으로 개발했습니다.</p>
         <ul class="ticks">
           <li>뜻 고르기 · 철자 쓰기 유형의 출제 · 채점, 오답 단어 반복 복습</li>
           <li>학생별로 다르게 섞어 출제</li>
@@ -198,7 +198,7 @@
         <div><dt>화면 (학생 22 · 관리자 21)</dt><dd>43</dd></div>
         <div><dt>iOS · 안드로이드 · 웹</dt><dd>3곳</dd></div>
       </dl>
-      <figure><img src="img/punda-admin.webp" width="1200" height="533" alt="더푼다 관리자 대시보드. 학습한 학생, 완료율, 문제 유형별 정답률" loading="lazy"><figcaption>관리자 대시보드 · 실제 화면, 수치는 테스트 데이터</figcaption></figure>
+      <figure><img src="img/punda-admin.webp" width="1200" height="533" alt="더푼다 관리자 대시보드. 학습한 학생, 완료율, 문제 유형별 정답률" loading="lazy"><figcaption>관리자 대시보드 · 실제 화면 · 수치는 테스트 데이터</figcaption></figure>
     </div>
   </article>
 </div></section>
