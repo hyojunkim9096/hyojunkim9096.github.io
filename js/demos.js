@@ -182,7 +182,7 @@
       R.appendChild(li);
     })(i);
     var sc=I('g-sc'),go=I('g-go');sc.textContent='';
-    if(G.step===0&&!G.read){I('g-t').textContent='손글씨 답안 여덟 개';I('g-n').textContent='[AI로 읽기]를 누르면 답을 글자로 바꾸고, 얼마나 자신 있는지도 함께 적습니다.';go.textContent='AI로 읽기';go.disabled=false}
+    if(G.step===0&&!G.read){I('g-t').textContent='손글씨 답안 여덟 개';I('g-n').textContent='[AI로 읽기]를 누르면 답을 글자로 바꾸고, 얼마나 자신 있는지도 함께 보여 줍니다.';go.textContent='AI로 읽기';go.disabled=false}
     else if(G.read<A.length){I('g-t').textContent='읽는 중';I('g-n').textContent=G.read+' / '+A.length;go.textContent='읽는 중';go.disabled=true}
     else if(left()){I('g-t').textContent='두 칸은 사람이 봅니다';I('g-n').textContent='자신 있는 여섯 칸은 그대로 두고, 헷갈리는 칸만 물어봅니다. 남은 칸 '+left()+'개';go.textContent='처음부터';go.disabled=false}
     else{
@@ -220,7 +220,7 @@
   function drawQ(){
     var bx=I('q');bx.textContent='';
     if(q.i>=q.l.length){
-      top(bx);var e=el('div','t-end'),im=el('img');im.src='img/punda-face.png';im.alt='';im.width=320;im.height=320;im.style.borderRadius='34px';
+      top(bx);var e=el('div','t-end'),im=el('img');im.src='img/punda-face.webp';im.alt='';im.width=320;im.height=320;im.style.borderRadius='34px';
       e.appendChild(im);e.appendChild(el('b',null,'오늘 단어를 다 풀었어요!'));e.appendChild(el('span','t-xp','경험치 +'+q.xp));e.appendChild(el('p',null,'한 번에 맞힌 단어 '+q.first+'개'));bx.appendChild(e);
       var s0=el('div','t-say2');s0.appendChild(btn('다시 풀기',reset,'t-vb'));bx.appendChild(s0);return;
     }
