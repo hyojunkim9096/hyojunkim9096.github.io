@@ -211,7 +211,7 @@ p{text-wrap:pretty}
 .gal--s .site h3{font-size:15px;line-height:1.4}
 .gal--s .site:first-child{grid-column:span 2}
 .gal--s .site:first-child .site-shot{aspect-ratio:3.3}
-.others{margin-top:var(--s6);display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s3) var(--s5);align-items:center;padding:18px 22px;border:1px dashed var(--rule);border-radius:var(--r-m);background:var(--mist)}
+.others{margin-top:var(--s6);display:grid;grid-template-columns:auto minmax(0,1fr);gap:var(--s3) var(--s5);align-items:baseline;padding:18px 22px;border:1px dashed var(--rule);border-radius:var(--r-m);background:var(--mist)}
 .others h3{font-size:15px;font-weight:800;color:var(--navy)}
 .others ul{display:flex;flex-wrap:wrap;gap:8px 22px}
 .others li{display:inline-flex;align-items:center;gap:8px;font-size:15px;font-weight:600}
