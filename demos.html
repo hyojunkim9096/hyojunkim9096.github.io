@@ -1,8 +1,8 @@
 <!doctype html>
 <html lang="ko"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#0C3778"><title>직접 체험 · 김효준 | WInO</title><meta name="description" content="권한별 화면, 홈페이지 만들기, 답안 채점, 단어 문제를 직접 눌러 볼 수 있습니다.">
-<meta property="og:type" content="website"><meta property="og:title" content="직접 체험 · 김효준 | WInO"><meta property="og:description" content="권한별 화면, 홈페이지 만들기, 답안 채점, 단어 문제를 직접 눌러 볼 수 있습니다."><meta property="og:url" content="https://hyojunkim9096.github.io/demos.html"><meta property="og:image" content="https://hyojunkim9096.github.io/og.png">
+<meta name="theme-color" content="#0C3778"><title>라이브 데모 · 김효준 | WInO</title><meta name="description" content="권한별 화면 · 홈페이지 빌더 · 답안 채점 · 단어 학습을 직접 조작해 볼 수 있는 데모입니다.">
+<meta property="og:type" content="website"><meta property="og:title" content="라이브 데모 · 김효준 | WInO"><meta property="og:description" content="권한별 화면 · 홈페이지 빌더 · 답안 채점 · 단어 학습을 직접 조작해 볼 수 있는 데모입니다."><meta property="og:url" content="https://hyojunkim9096.github.io/demos.html"><meta property="og:image" content="https://hyojunkim9096.github.io/og.png">
 <link rel="icon" href="img/wino.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/pretendard.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="css/demo.css"><link rel="stylesheet" href="css/site.css">
@@ -11,20 +11,20 @@
 <a class="skip" href="#content">본문 바로 가기</a>
 <header class="top"><div class="wrap top-in">
   <a class="brand" href="index.html" aria-label="WInO 김효준 포트폴리오 처음으로"><img src="img/wordmark.svg" width="74" height="22" alt="WInO"><span>김효준</span></a>
-  <nav class="nav" aria-label="주요 메뉴"><a href="index.html">소개</a><a href="details.html">프로젝트</a><a href="public.html">참여한 프로젝트</a><a href="demos.html" aria-current="page">체험</a><a href="career.html">경력</a><a href="practice.html">기술</a></nav>
+  <nav class="nav" aria-label="주요 메뉴"><a href="index.html">소개</a><a href="details.html">프로젝트</a><a href="public.html">참여한 프로젝트</a><a href="demos.html" aria-current="page">데모</a><a href="career.html">경력</a><a href="practice.html">기술</a></nav>
   <a class="btn btn--s" href="resume.pdf" download>이력서 <small>PDF</small></a>
 </div></header>
 <main id="content">
 <section class="page-head on-navy"><div class="wrap" style="padding-bottom:0">
-  <p class="eyebrow">Live demo</p><h1>직접 <em>체험</em></h1>
-  <p class="lead">만들고 있는 화면 네 가지를 눌러 볼 수 있습니다. 학원 이름과 학생 수, 점수는 모두 예시 데이터입니다.</p>
+  <p class="eyebrow">Live demo</p><h1>라이브 <em>데모</em></h1>
+  <p class="lead">개발 중인 화면 네 가지를 직접 조작해 볼 수 있습니다. 학원 이름 · 학생 수 · 점수는 모두 예시 데이터입니다.</p>
 </div></section>
 <section class="try" id="try"><div class="wrap">
-<div class="t-tabs" role="tablist" aria-label="눌러 볼 화면">
-      <button type="button" role="tab" id="tt1" aria-controls="tp1" aria-selected="true"><b>원생 현황</b><span>권한에 따라 바뀌는 화면</span></button>
-      <button type="button" role="tab" id="tt2" aria-controls="tp2" aria-selected="false" tabindex="-1"><b>홈페이지 만들기</b><span>끌어 놓아 바꾸는 화면</span></button>
-      <button type="button" role="tab" id="tt3" aria-controls="tp3" aria-selected="false" tabindex="-1"><b>답안 채점</b><span>AI가 읽고 사람이 확인</span></button>
-      <button type="button" role="tab" id="tt4" aria-controls="tp4" aria-selected="false" tabindex="-1"><b>더푼다</b><span>영어 단어 문제 풀기</span></button>
+<div class="t-tabs" role="tablist" aria-label="데모 화면 선택">
+      <button type="button" role="tab" id="tt1" aria-controls="tp1" aria-selected="true"><b>원생 현황</b><span>권한별로 달라지는 화면</span></button>
+      <button type="button" role="tab" id="tt2" aria-controls="tp2" aria-selected="false" tabindex="-1"><b>홈페이지 빌더</b><span>드래그 앤 드롭 편집</span></button>
+      <button type="button" role="tab" id="tt3" aria-controls="tp3" aria-selected="false" tabindex="-1"><b>답안 채점</b><span>AI 판독 후 사람 검수</span></button>
+      <button type="button" role="tab" id="tt4" aria-controls="tp4" aria-selected="false" tabindex="-1"><b>더푼다</b><span>영어 단어 학습</span></button>
     </div>
     <div class="t-stage">
       <div class="t-panel" role="tabpanel" id="tp1" aria-labelledby="tt1">
@@ -85,8 +85,8 @@
 </main>
 <footer class="contact contact--s on-navy" id="contact"><div class="wrap">
   <p class="eyebrow">Contact</p>
-  <h2>만들고 싶은 시스템이 있으면 편하게 연락 주세요.</h2>
+  <h2>프로젝트 문의 · 협업 제안은 메일로 받습니다.</h2>
   <div class="mail-row"><a class="email" href="mailto:hyojunkim9096@gmail.com">hyojunkim9096@gmail.com</a><button type="button" class="btn btn--line btn--s" id="copy-mail" hidden>주소 복사</button><span id="copy-status" role="status"></span></div>
-  <div class="foot"><span>© WInO · 김효준</span><nav aria-label="바닥 링크"><a href="resume.pdf" download>이력서 PDF</a><a href="pdf/portfolio-intro.pdf" download>소개서 PDF</a><a href="https://github.com/hyojunkim9096">GitHub</a><a href="index.html">처음으로</a></nav></div>
+  <div class="foot"><span>© WInO · 김효준</span><nav aria-label="하단 링크"><a href="resume.pdf" download>이력서 PDF</a><a href="pdf/portfolio-intro.pdf" download>소개서 PDF</a><a href="https://github.com/hyojunkim9096">GitHub</a><a href="index.html">처음으로</a></nav></div>
 </div></footer>
 </body></html>

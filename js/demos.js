@@ -13,7 +13,7 @@
   }
 
   /* 탭 */
-  var FOOT=['실제 시스템은 메뉴 177개를 그룹 권한에 따라 이렇게 나눠 보여 줍니다.','실제 홈 빌더도 끌어 놓아 차례를 바꾸고, 저장한 것과 발행한 것을 나눕니다.','실제 시스템도 답안지를 읽은 뒤 검수를 거쳐 성적표로 잇습니다.','실제 앱도 뜻 고르기와 철자 쓰기를 섞어 내고, 틀린 단어를 다시 묻습니다.'];
+  var FOOT=['실제 시스템은 메뉴 177개를 그룹 권한에 따라 이와 같이 구분해 보여 줍니다.','실제 홈 빌더도 드래그 앤 드롭으로 순서를 바꾸고, 저장본과 발행본을 구분합니다.','실제 시스템도 답안지 판독 후 검수를 거쳐 성적표로 연계합니다.','실제 앱도 뜻 고르기와 철자 쓰기를 섞어 출제하고, 틀린 단어를 다시 출제합니다.'];
   var tabs=[].slice.call(root.querySelectorAll('[role=tab]'));
   function pick(i,focus){
     tabs.forEach(function(t,k){var on=k===i;t.setAttribute('aria-selected',String(on));t.tabIndex=on?0:-1;I(t.getAttribute('aria-controls')).hidden=!on});
